@@ -1,0 +1,5 @@
+demo1@example.com:Password123
+demo2@example.org:Secret456
+test.user@gmail.com:MyPass789
+user123@yahoo.com:DemoPass001
+sample.account@domain.com:TestPass2025
